@@ -1,0 +1,28 @@
+{
+  "slug": "mercado-livre-logistics-sla-fulfillment-pena",
+  "name": "Mercado Livre Logistics SLA & Fulfillment Penalty Auditor",
+  "platform": "apify",
+  "niche": "Apify Store • E-commerce Operations & Marketplace Compliance",
+  "pitch_summary": "Automates the reconciliation of Mercado Livre fulfillment logistics data against actual payout deductions to identify unauthorized shipping penalties and SLA breach overcharges. It calculates the delta between expected and actual net payouts based on official API logistics events.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "audit_fulfillment_penalties",
+    "reconcile_shipping_deductions",
+    "generate_sla_compliance_report"
+  ],
+  "sample_payload": {
+    "seller_id": "ML-99827341",
+    "date_range_start": "2023-10-01",
+    "date_range_end": "2023-10-31",
+    "currency": "BRL",
+    "threshold_variance_pct": 0.02,
+    "include_shipping_labels": true
+  },
+  "scopes": [
+    "read:orders",
+    "read:billing",
+    "read:shipping_labels",
+    "read:fulfillment_metrics"
+  ],
+  "payment_url": "https://buy.stripe.com/eVqaEZ6814pY1lO1ZN9N043"
+}
